@@ -1,0 +1,33 @@
+{
+  "name": "mersvirus",
+  "license": "MIT",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "node scripts/start.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/lib/*.test.ts",
+    "assets": "node scripts/make-assets.mjs",
+    "facts:check": "tsx scripts/facts-check.ts"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "0.170.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "sharp": "^0.35.6",
+    "tsx": "^4.20.0",
+    "typescript": "^5"
+  }
+}
