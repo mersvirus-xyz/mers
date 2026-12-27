@@ -1,0 +1,9 @@
+.git
+node_modules
+.next
+.next-*
+.env*
+*.pem
+*.tsbuildinfo
+Dockerfile
+.dockerignore
