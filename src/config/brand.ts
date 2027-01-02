@@ -1,7 +1,7 @@
 // Single place to change the project's identity. To publish the token address, replace the value of CA below: the token page,
 // token.json and the trade link all follow. Anything that is not 0x + 40 hex digits reads as "not announced yet".
 
-const CA: string = "TBA";
+const CA: string = "0x963be72792afc83b2c68ba976224200fa04bf8b2";
 
 /** True once the domain serves this site. While false, pages ask search engines not to index them. */
 export const DOMAIN_LIVE: boolean = true;

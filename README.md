@@ -72,7 +72,7 @@ Open http://localhost:7700. Nothing has to be configured.
 
 ## Token
 
-$MERS is the MERS Virus token on Robinhood Chain. Contract address: announced on https://mersvirus.xyz at launch. Until then any token that uses this name or ticker is a different one. Other tokens may use the same ticker, so compare the full address. What is known about fees and team holdings is on the `/token` page. Holding it gives nothing, and it can lose all its value. The project is independent and not linked to WHO or any other health body.
+$MERS is the MERS Virus token on Robinhood Chain. Its only contract address is `0x963be72792afc83b2c68ba976224200fa04bf8b2`, and it is also on https://mersvirus.xyz/token. Other tokens may use the same ticker, so compare the full address. What is known about fees and team holdings is on the `/token` page. Holding it gives nothing, and it can lose all its value. The project is independent and not linked to WHO or any other health body.
 
 ## Deploy your own
 
